@@ -1,0 +1,15 @@
+[package]
+name = "rust-hello"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# axum — HTTP framework (similar to Spring Boot's @RestController)
+axum = "0.8"
+# serde — serialization/deserialization (similar to Jackson in Java)
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# tokio — async runtime (similar to Java's virtual threads / CompletableFuture executor)
+tokio = { version = "1", features = ["full"] }
+# uuid — generate unique IDs (similar to java.util.UUID)
+uuid = { version = "1", features = ["v4", "serde"] }
